@@ -6,7 +6,8 @@
       "Bash(done)",
       "Bash(pip install:*)",
       "Bash(python -c:*)",
-      "Bash(python:*)"
+      "Bash(python:*)",
+      "Bash(claude --cwd \"C:\\\\D\\\\github\\\\hackathon-Zero-BRONZE-TIER-samad-developer\" --print \"You are the AI Employee. Process the task files in /Needs_Action/ right now.\n\n1. Read CLAUDE.md for your operating rules\n2. Read Company_Handbook.md for business rules\n3. List all .md files in /Needs_Action/ \\(ignore README.md and EMAIL_TEMPLATE.md\\)\n4. For the file FILE_20260218_123559_test_invoice_request.md:\n   - Read it\n   - Create a Plan in /Plans/ \\(e.g. PLAN_file_test_invoice.md\\)\n   - Move the task file and its companion .txt to /Done/\n   - Update Dashboard.md Recent Activity section\n   - Log the action to /Logs/2026-02-18.json\n5. Do not send emails or make payments without creating an approval file first.\")"
     ]
   }
 }

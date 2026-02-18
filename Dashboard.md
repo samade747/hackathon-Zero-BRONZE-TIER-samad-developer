@@ -11,14 +11,15 @@
 
 ## Queue Status
 - **Needs Action**: 0 items
-- **Pending Approval**: 0 items
+- **Pending Approval**: 1 item
 - **In Progress**: 0 items
 
 ## Alerts
 *(none)*
 
 ## Recent Activity (Last 24h)
-*(no activity yet)*
+- [2026-02-18 12:40] File drop processed: test_invoice_request.txt -> Invoice approval created
+- [2026-02-18 12:35] File drop detected: test_invoice_request.txt
 
 ## Upcoming Deadlines
 *(none set)*
