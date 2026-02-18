@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-02-18T12:35:59.390055",
+    "action_type": "file_drop_detected",
+    "actor": "FilesystemWatcher",
+    "target": "test_invoice_request.txt",
+    "result": "success",
+    "details": {
+      "action_file": "FILE_20260218_123559_test_invoice_request.md"
+    }
+  },
+  {
+    "timestamp": "2026-02-18T12:35:59.394465",
+    "action_type": "file_drop_detected",
+    "actor": "FilesystemWatcher",
+    "target": "test_invoice_request.txt",
+    "result": "success",
+    "details": {
+      "action_file": "FILE_20260218_123559_test_invoice_request.md"
+    }
+  }
+]
