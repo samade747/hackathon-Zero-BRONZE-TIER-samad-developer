@@ -1,0 +1,35 @@
+# Secrets — NEVER commit these
+.env
+gmail_credentials.json
+gmail_token.pickle
+*.pickle
+.gmail_processed.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs (optional — you may want to track these)
+# Logs/*.json
+
+# Node
+node_modules/
+
+# Temp files
+*.tmp
+~*
